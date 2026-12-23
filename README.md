@@ -1,9 +1,9 @@
 
-## DS 246 - Generative and Agentic AI in Practice
+## DS 246 - Generative and Agentic AI in Practices
 
-# Real-Time Agentic Voice Assistant with Web Search & Low Latency
+# Real-Time Agentic Voice Assistant or Agent with Web Search & Low Latency
 
-This real-time **agentic voice assistant** provides a truly conversational experience with intelligent web search capabilities. The system autonomously decides when to search the web, gathers context from multiple sources, and delivers informed responses with proper citations - all while maintaining minimal latency for seamless interaction.
+This real-time **agentic voice assistants** provides a truly conversational experience with intelligent web search capabilities. The system autonomously decides when to search the web, gathers context from multiple sources, and delivers informed responses with proper citations - all while maintaining minimal latency for seamless interaction.
 
 ## 🎯 Core Features
 
@@ -13,7 +13,7 @@ We utilize an advanced VAD module to intelligently detect when a user begins spe
 - Efficient resource usage
 - Natural conversation flow
 
-### 2: **Speech-to-Text (FasterWhisper)**
+### 2: **Speech-to-Text server (FasterWhisper)**
 Once the user finishes speaking, recorded audio is immediately transcribed using **FasterWhisper (medium model)** running on CUDA for:
 - Fast and accurate speech-to-text conversion
 - Multi-language support
